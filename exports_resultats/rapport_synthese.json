@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "date_generation": "2025-11-21T23:08:49.286788",
+    "source": "Redpanda - client_tickets",
+    "total_tickets": 50
+  },
+  "statistiques_generales": {
+    "total": 50,
+    "par_priorite": {
+      "Critique": 9,
+      "Haute": 17,
+      "Moyenne": 14,
+      "Basse": 10
+    },
+    "type_plus_frequent": "Support produit",
+    "equipe_plus_chargee": "Équipe Technique"
+  },
+  "repartition_types": [
+    {
+      "type_demande": "Support produit",
+      "nombre_tickets": 11
+    },
+    {
+      "type_demande": "Demande d'information",
+      "nombre_tickets": 10
+    },
+    {
+      "type_demande": "Question technique",
+      "nombre_tickets": 8
+    },
+    {
+      "type_demande": "Réclamation",
+      "nombre_tickets": 8
+    },
+    {
+      "type_demande": "Modification commande",
+      "nombre_tickets": 6
+    },
+    {
+      "type_demande": "Facturation",
+      "nombre_tickets": 4
+    },
+    {
+      "type_demande": "Retour produit",
+      "nombre_tickets": 3
+    }
+  ],
+  "repartition_equipes": [
+    {
+      "equipe_assignee": "Équipe Technique",
+      "total_tickets": 19
+    },
+    {
+      "equipe_assignee": "Équipe Service Client",
+      "total_tickets": 18
+    },
+    {
+      "equipe_assignee": "Équipe Ventes",
+      "total_tickets": 6
+    },
+    {
+      "equipe_assignee": "Équipe Comptabilité",
+      "total_tickets": 4
+    },
+    {
+      "equipe_assignee": "Équipe Logistique",
+      "total_tickets": 3
+    }
+  ]
+}

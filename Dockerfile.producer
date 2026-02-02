@@ -1,0 +1,24 @@
+# Dockerfile pour le générateur de tickets
+FROM python:3.11-slim
+
+LABEL maintainer="InduTech POC Team"
+LABEL description="Générateur de tickets clients pour Redpanda"
+
+# Définir le répertoire de travail
+WORKDIR /app
+
+# Copier les fichiers requirements
+COPY requirements.txt .
+
+# Installer les dépendances
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copier le script du producteur
+COPY ticket_producer.py .
+
+# Variable d'environnement pour Redpanda
+ENV REDPANDA_BROKER=redpanda:9092
+ENV TOPIC_NAME=client_tickets
+
+# Commande par défaut - génère des tickets en continu
+CMD ["python", "-u", "ticket_producer.py"]

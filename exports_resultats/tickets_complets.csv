@@ -1,0 +1,51 @@
+ticket_id,client_id,date_creation,demande,type_demande,priorite,date_creation_ts,equipe_assignee,score_priorite
+TKT-000001,CLI-1791,2025-11-20T23:43:39.627124,Comment utiliser la fonctionnalité X ?,Question technique,Basse,2025-11-20 23:43:39.627124,Équipe Technique,1
+TKT-000004,CLI-3591,2025-11-20T23:43:41.278669,"Le produit est défectueux, je souhaite un remboursement",Support produit,Moyenne,2025-11-20 23:43:41.278669,Équipe Technique,2
+TKT-000012,CLI-2360,2025-11-20T23:43:45.306935,Demande de documentation technique,Réclamation,Basse,2025-11-20 23:43:45.306935,Équipe Service Client,1
+TKT-000014,CLI-6152,2025-11-20T23:43:46.313686,Demande de documentation technique,Demande d'information,Haute,2025-11-20 23:43:46.313686,Équipe Service Client,3
+TKT-000021,CLI-9258,2025-11-20T23:43:49.834006,Je voudrais modifier mon abonnement,Retour produit,Haute,2025-11-20 23:43:49.834006,Équipe Logistique,3
+TKT-000023,CLI-2400,2025-11-20T23:43:50.840006,Je souhaite connaître le statut de ma commande,Demande d'information,Haute,2025-11-20 23:43:50.840006,Équipe Service Client,3
+TKT-000030,CLI-8971,2025-11-20T23:43:54.362784,Question sur les délais de livraison,Support produit,Haute,2025-11-20 23:43:54.362784,Équipe Technique,3
+TKT-000032,CLI-7986,2025-11-20T23:43:55.369611,Je n'ai pas reçu ma facture,Support produit,Haute,2025-11-20 23:43:55.369611,Équipe Technique,3
+TKT-000037,CLI-9663,2025-11-20T23:43:57.886980,Question sur les délais de livraison,Question technique,Critique,2025-11-20 23:43:57.886980,Équipe Technique,4
+TKT-000038,CLI-1702,2025-11-20T23:43:58.389715,Problème de connexion à mon compte,Réclamation,Haute,2025-11-20 23:43:58.389715,Équipe Service Client,3
+TKT-000042,CLI-3852,2025-11-20T23:44:00.403507,Je souhaite connaître le statut de ma commande,Question technique,Moyenne,2025-11-20 23:44:00.403507,Équipe Technique,2
+TKT-000044,CLI-9248,2025-11-20T23:44:01.409519,Question sur les délais de livraison,Facturation,Moyenne,2025-11-20 23:44:01.409519,Équipe Comptabilité,2
+TKT-000047,CLI-4614,2025-11-20T23:44:02.919614,Mon produit ne fonctionne pas correctement,Demande d'information,Critique,2025-11-20 23:44:02.919614,Équipe Service Client,4
+TKT-000005,CLI-5756,2025-11-20T23:43:41.782153,Besoin d'assistance pour l'installation,Modification commande,Haute,2025-11-20 23:43:41.782153,Équipe Ventes,3
+TKT-000006,CLI-1433,2025-11-20T23:43:42.285731,"Le produit est défectueux, je souhaite un remboursement",Modification commande,Moyenne,2025-11-20 23:43:42.285731,Équipe Ventes,2
+TKT-000007,CLI-1884,2025-11-20T23:43:42.789733,Besoin d'assistance pour l'installation,Modification commande,Haute,2025-11-20 23:43:42.789733,Équipe Ventes,3
+TKT-000009,CLI-3409,2025-11-20T23:43:43.796005,Mon produit ne fonctionne pas correctement,Support produit,Critique,2025-11-20 23:43:43.796005,Équipe Technique,4
+TKT-000010,CLI-3442,2025-11-20T23:43:44.299817,Problème de connexion à mon compte,Réclamation,Moyenne,2025-11-20 23:43:44.299817,Équipe Service Client,2
+TKT-000013,CLI-9532,2025-11-20T23:43:45.810083,"Le produit est défectueux, je souhaite un remboursement",Réclamation,Moyenne,2025-11-20 23:43:45.810083,Équipe Service Client,2
+TKT-000015,CLI-8030,2025-11-20T23:43:46.816284,Besoin d'assistance pour l'installation,Support produit,Critique,2025-11-20 23:43:46.816284,Équipe Technique,4
+TKT-000016,CLI-8536,2025-11-20T23:43:47.319859,Demande de documentation technique,Modification commande,Critique,2025-11-20 23:43:47.319859,Équipe Ventes,4
+TKT-000018,CLI-8481,2025-11-20T23:43:48.325332,Je n'ai pas reçu ma facture,Demande d'information,Moyenne,2025-11-20 23:43:48.325332,Équipe Service Client,2
+TKT-000020,CLI-8650,2025-11-20T23:43:49.331321,Je voudrais modifier mon abonnement,Demande d'information,Haute,2025-11-20 23:43:49.331321,Équipe Service Client,3
+TKT-000024,CLI-5558,2025-11-20T23:43:51.343557,Je voudrais modifier mon abonnement,Support produit,Basse,2025-11-20 23:43:51.343557,Équipe Technique,1
+TKT-000025,CLI-5587,2025-11-20T23:43:51.846216,"Le produit est défectueux, je souhaite un remboursement",Support produit,Haute,2025-11-20 23:43:51.846216,Équipe Technique,3
+TKT-000026,CLI-1773,2025-11-20T23:43:52.349239,Je voudrais modifier mon abonnement,Retour produit,Moyenne,2025-11-20 23:43:52.349239,Équipe Logistique,2
+TKT-000027,CLI-3363,2025-11-20T23:43:52.851796,Besoin d'assistance pour l'installation,Facturation,Haute,2025-11-20 23:43:52.851796,Équipe Comptabilité,3
+TKT-000029,CLI-8119,2025-11-20T23:43:53.859437,"Le produit est défectueux, je souhaite un remboursement",Question technique,Haute,2025-11-20 23:43:53.859437,Équipe Technique,3
+TKT-000033,CLI-3118,2025-11-20T23:43:55.872652,Question sur les délais de livraison,Demande d'information,Haute,2025-11-20 23:43:55.872652,Équipe Service Client,3
+TKT-000034,CLI-2725,2025-11-20T23:43:56.377208,Demande de documentation technique,Question technique,Moyenne,2025-11-20 23:43:56.377208,Équipe Technique,2
+TKT-000035,CLI-4111,2025-11-20T23:43:56.880485,Demande de documentation technique,Réclamation,Basse,2025-11-20 23:43:56.880485,Équipe Service Client,1
+TKT-000036,CLI-6341,2025-11-20T23:43:57.383879,Comment utiliser la fonctionnalité X ?,Question technique,Haute,2025-11-20 23:43:57.383879,Équipe Technique,3
+TKT-000040,CLI-5437,2025-11-20T23:43:59.397003,Comment utiliser la fonctionnalité X ?,Question technique,Basse,2025-11-20 23:43:59.397003,Équipe Technique,1
+TKT-000041,CLI-7919,2025-11-20T23:43:59.900102,"Le produit est défectueux, je souhaite un remboursement",Demande d'information,Critique,2025-11-20 23:43:59.900102,Équipe Service Client,4
+TKT-000043,CLI-7957,2025-11-20T23:44:00.906766,Mon produit ne fonctionne pas correctement,Question technique,Moyenne,2025-11-20 23:44:00.906766,Équipe Technique,2
+TKT-000048,CLI-2509,2025-11-20T23:44:03.423014,Je n'ai pas reçu ma facture,Demande d'information,Haute,2025-11-20 23:44:03.423014,Équipe Service Client,3
+TKT-000002,CLI-9328,2025-11-20T23:43:40.261152,Demande de documentation technique,Facturation,Haute,2025-11-20 23:43:40.261152,Équipe Comptabilité,3
+TKT-000003,CLI-1740,2025-11-20T23:43:40.775472,Besoin d'assistance pour l'installation,Support produit,Critique,2025-11-20 23:43:40.775472,Équipe Technique,4
+TKT-000008,CLI-4896,2025-11-20T23:43:43.293171,Demande de documentation technique,Demande d'information,Basse,2025-11-20 23:43:43.293171,Équipe Service Client,1
+TKT-000011,CLI-4525,2025-11-20T23:43:44.803840,Besoin d'assistance pour l'installation,Facturation,Basse,2025-11-20 23:43:44.803840,Équipe Comptabilité,1
+TKT-000017,CLI-7386,2025-11-20T23:43:47.822465,Comment utiliser la fonctionnalité X ?,Réclamation,Critique,2025-11-20 23:43:47.822465,Équipe Service Client,4
+TKT-000019,CLI-9497,2025-11-20T23:43:48.828218,Mon produit ne fonctionne pas correctement,Retour produit,Moyenne,2025-11-20 23:43:48.828218,Équipe Logistique,2
+TKT-000022,CLI-9973,2025-11-20T23:43:50.337323,Problème de connexion à mon compte,Support produit,Basse,2025-11-20 23:43:50.337323,Équipe Technique,1
+TKT-000028,CLI-7365,2025-11-20T23:43:53.355445,Besoin d'assistance pour l'installation,Support produit,Basse,2025-11-20 23:43:53.355445,Équipe Technique,1
+TKT-000031,CLI-6731,2025-11-20T23:43:54.866574,Demande de documentation technique,Demande d'information,Basse,2025-11-20 23:43:54.866574,Équipe Service Client,1
+TKT-000039,CLI-3368,2025-11-20T23:43:58.892945,Question sur les délais de livraison,Modification commande,Moyenne,2025-11-20 23:43:58.892945,Équipe Ventes,2
+TKT-000045,CLI-6459,2025-11-20T23:44:01.912560,Je voudrais modifier mon abonnement,Support produit,Haute,2025-11-20 23:44:01.912560,Équipe Technique,3
+TKT-000046,CLI-8144,2025-11-20T23:44:02.415148,"Le produit est défectueux, je souhaite un remboursement",Modification commande,Moyenne,2025-11-20 23:44:02.415148,Équipe Ventes,2
+TKT-000049,CLI-6987,2025-11-20T23:44:03.926663,Mon produit ne fonctionne pas correctement,Réclamation,Moyenne,2025-11-20 23:44:03.926663,Équipe Service Client,2
+TKT-000050,CLI-9655,2025-11-20T23:44:04.429308,Comment utiliser la fonctionnalité X ?,Réclamation,Critique,2025-11-20 23:44:04.429308,Équipe Service Client,4

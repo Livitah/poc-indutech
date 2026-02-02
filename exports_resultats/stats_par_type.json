@@ -1,0 +1,72 @@
+[
+  {
+    "type_demande":"Support produit",
+    "equipe_assignee":"Équipe Technique",
+    "nombre_tickets":11,
+    "priorite_moyenne":2.64,
+    "nb_critiques":3,
+    "nb_haute":4,
+    "nb_moyenne":1,
+    "nb_basse":3
+  },
+  {
+    "type_demande":"Demande d'information",
+    "equipe_assignee":"Équipe Service Client",
+    "nombre_tickets":10,
+    "priorite_moyenne":2.7,
+    "nb_critiques":2,
+    "nb_haute":5,
+    "nb_moyenne":1,
+    "nb_basse":2
+  },
+  {
+    "type_demande":"Question technique",
+    "equipe_assignee":"Équipe Technique",
+    "nombre_tickets":8,
+    "priorite_moyenne":2.25,
+    "nb_critiques":1,
+    "nb_haute":2,
+    "nb_moyenne":3,
+    "nb_basse":2
+  },
+  {
+    "type_demande":"Réclamation",
+    "equipe_assignee":"Équipe Service Client",
+    "nombre_tickets":8,
+    "priorite_moyenne":2.38,
+    "nb_critiques":2,
+    "nb_haute":1,
+    "nb_moyenne":3,
+    "nb_basse":2
+  },
+  {
+    "type_demande":"Modification commande",
+    "equipe_assignee":"Équipe Ventes",
+    "nombre_tickets":6,
+    "priorite_moyenne":2.67,
+    "nb_critiques":1,
+    "nb_haute":2,
+    "nb_moyenne":3,
+    "nb_basse":0
+  },
+  {
+    "type_demande":"Facturation",
+    "equipe_assignee":"Équipe Comptabilité",
+    "nombre_tickets":4,
+    "priorite_moyenne":2.25,
+    "nb_critiques":0,
+    "nb_haute":2,
+    "nb_moyenne":1,
+    "nb_basse":1
+  },
+  {
+    "type_demande":"Retour produit",
+    "equipe_assignee":"Équipe Logistique",
+    "nombre_tickets":3,
+    "priorite_moyenne":2.33,
+    "nb_critiques":0,
+    "nb_haute":1,
+    "nb_moyenne":2,
+    "nb_basse":0
+  }
+]

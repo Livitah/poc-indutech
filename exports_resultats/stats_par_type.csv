@@ -1,0 +1,8 @@
+type_demande,equipe_assignee,nombre_tickets,priorite_moyenne,nb_critiques,nb_haute,nb_moyenne,nb_basse
+Support produit,Équipe Technique,11,2.64,3,4,1,3
+Demande d'information,Équipe Service Client,10,2.7,2,5,1,2
+Question technique,Équipe Technique,8,2.25,1,2,3,2
+Réclamation,Équipe Service Client,8,2.38,2,1,3,2
+Modification commande,Équipe Ventes,6,2.67,1,2,3,0
+Facturation,Équipe Comptabilité,4,2.25,0,2,1,1
+Retour produit,Équipe Logistique,3,2.33,0,1,2,0

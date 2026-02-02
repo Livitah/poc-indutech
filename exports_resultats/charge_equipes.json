@@ -1,0 +1,47 @@
+[
+  {
+    "equipe_assignee":"Équipe Technique",
+    "total_tickets":19,
+    "tickets_critiques":4,
+    "tickets_haute":6,
+    "tickets_moyenne":4,
+    "tickets_basse":5,
+    "score_moyen":2.47
+  },
+  {
+    "equipe_assignee":"Équipe Service Client",
+    "total_tickets":18,
+    "tickets_critiques":4,
+    "tickets_haute":6,
+    "tickets_moyenne":4,
+    "tickets_basse":4,
+    "score_moyen":2.56
+  },
+  {
+    "equipe_assignee":"Équipe Ventes",
+    "total_tickets":6,
+    "tickets_critiques":1,
+    "tickets_haute":2,
+    "tickets_moyenne":3,
+    "tickets_basse":0,
+    "score_moyen":2.67
+  },
+  {
+    "equipe_assignee":"Équipe Comptabilité",
+    "total_tickets":4,
+    "tickets_critiques":0,
+    "tickets_haute":2,
+    "tickets_moyenne":1,
+    "tickets_basse":1,
+    "score_moyen":2.25
+  },
+  {
+    "equipe_assignee":"Équipe Logistique",
+    "total_tickets":3,
+    "tickets_critiques":0,
+    "tickets_haute":1,
+    "tickets_moyenne":2,
+    "tickets_basse":0,
+    "score_moyen":2.33
+  }
+]

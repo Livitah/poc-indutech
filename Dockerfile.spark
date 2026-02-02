@@ -1,0 +1,39 @@
+# Dockerfile pour le traitement PySpark
+FROM eclipse-temurin:11-jre-focal
+
+LABEL maintainer="InduTech POC Team"
+LABEL description="Traitement et analyse des tickets avec PySpark"
+
+# Installer Python 3.11
+RUN apt-get update && \
+    apt-get install -y python3 python3-pip && \
+    rm -rf /var/lib/apt/lists/*
+
+# Définir le répertoire de travail
+WORKDIR /app
+
+# Copier les fichiers requirements
+COPY requirements_spark.txt .
+
+# Installer les dépendances Python
+RUN pip3 install --no-cache-dir -r requirements_spark.txt
+
+# Copier les scripts PySpark
+COPY spark_batch_analysis.py .
+COPY spark_ticket_processor.py .
+COPY export_pandas.py .
+
+# Vérifier que les fichiers sont bien copiés (pour debug)
+RUN ls -la /app/
+
+# Variables d'environnement
+ENV REDPANDA_BROKER=redpanda:9092
+ENV TOPIC_NAME=client_tickets
+ENV PYSPARK_PYTHON=python3
+ENV PYSPARK_DRIVER_PYTHON=python3
+
+# Créer le dossier exports
+RUN mkdir -p /app/exports_resultats
+
+# Commande par défaut - streaming temps réel
+CMD ["python3", "spark_ticket_processor.py"]

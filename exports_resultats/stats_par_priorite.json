@@ -1,0 +1,22 @@
+[
+  {
+    "priorite":"Critique",
+    "nombre_tickets":9,
+    "pourcentage":18.0
+  },
+  {
+    "priorite":"Haute",
+    "nombre_tickets":17,
+    "pourcentage":34.0
+  },
+  {
+    "priorite":"Moyenne",
+    "nombre_tickets":14,
+    "pourcentage":28.0
+  },
+  {
+    "priorite":"Basse",
+    "nombre_tickets":10,
+    "pourcentage":20.0
+  }
+]

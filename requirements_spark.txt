@@ -1,0 +1,5 @@
+pyspark==3.5.0
+kafka-python==2.0.2
+findspark==2.0.1
+pandas>=2.0.0
+openpyxl>=3.0.0
